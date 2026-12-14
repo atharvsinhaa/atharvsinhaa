@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/atharvsinhaa/LedgerFlow"><img src="assets/card-ledgerflow.svg" width="49%" alt="LedgerFlow" /></a>
-  <a href="https://github.com/atharvsinhaa/SkinCancerDet."><img src="assets/card-skincancerdet.svg" width="49%" alt="SkinCancerDet" /></a>
+  <a href="https://github.com/atharvsinhaa/SkinCancerDet"><img src="assets/card-skincancerdet.svg" width="49%" alt="SkinCancerDet" /></a>
   <a href="https://github.com/atharvsinhaa/AI-UMS"><img src="assets/card-ai-ums.svg" width="49%" alt="AI-UMS" /></a>
   <a href="https://github.com/atharvsinhaa/ZENITH"><img src="assets/card-zenith.svg" width="49%" alt="ZENITH" /></a>
 </p>
